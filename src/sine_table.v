@@ -1,11 +1,11 @@
 `default_nettype none
 // Adapted from Mike Bell's
 // https://github.com/MichaelBell/tt08-pwm-example/blob/main/src/sine.v
+
 module sine_lookup(
     input  wire [7:0]   phase,
     output wire [7:0]   sample
 );
-
 
     // The sine data table has 64 entries, and these are reflected to create a total of 256
     // values across a full period.  Every divider+1 clocks, we move to the next entry in the table.

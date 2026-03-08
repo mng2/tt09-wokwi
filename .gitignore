@@ -1,7 +1,8 @@
 .DS_Store
 .idea
-.vscode
 *.vcd
+*.fst
+*.fst.hier
 runs
 tt_submission
 src/user_config.json
